@@ -1,0 +1,41 @@
+:root {
+  color-scheme: dark;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #111; color: #e8e8e8; }
+
+#home { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+h1 { margin: 0; font-size: 28px; }
+.sub { margin: 6px 0 28px; color: #999; }
+h2 { font-size: 15px; color: #aaa; font-weight: 600; margin: 28px 0 10px; }
+
+#info { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0;
+  background: #1b1b1b; border: 1px solid #2a2a2a; border-radius: 10px; padding: 14px 16px; }
+#info dt { color: #888; }
+#info dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+#tests { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+#tests button { text-align: left; padding: 10px 12px; border-radius: 8px; border: 1px solid #2c2c2c;
+  background: #1b1b1b; color: inherit; font: inherit; cursor: pointer; display: flex; gap: 10px; align-items: center; }
+#tests button:hover { border-color: #555; }
+#tests .swatch { width: 18px; height: 18px; border-radius: 4px; flex: none; border: 1px solid #444; }
+
+button.primary { margin-top: 14px; padding: 12px 22px; font: inherit; font-weight: 600; border: 0;
+  border-radius: 8px; background: #0a84ff; color: #fff; cursor: pointer; }
+button.primary:hover { background: #2b95ff; }
+
+.help ul { padding-left: 18px; line-height: 1.75; color: #ccc; }
+.help a { color: #0a84ff; }
+kbd { display: inline-block; padding: 0 6px; border: 1px solid #444; border-radius: 4px; font: 12px ui-monospace, monospace; background: #222; }
+
+#stage { position: fixed; inset: 0; cursor: none; background: #000; }
+#stage.show-cursor { cursor: default; }
+#canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#hud { position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); display: flex; gap: 14px;
+  align-items: center; padding: 8px 14px; border-radius: 999px; background: rgba(40, 40, 40, 0.82);
+  color: #eee; font-size: 13px; white-space: nowrap; backdrop-filter: blur(8px); transition: opacity 0.3s; pointer-events: none; }
+#hud.hidden { opacity: 0; }
+#hud-name { font-weight: 600; }
+#hud-tip { color: #bbb; }
+#hud-step { color: #888; font-variant-numeric: tabular-nums; }
