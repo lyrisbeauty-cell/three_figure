@@ -9,10 +9,11 @@ export default defineConfig({
   base: './',
   build: {
     rollupOptions: {
-      // 两个页面：开源模型小镇 + 办公室
+      // 三个页面：开源模型小镇 + 办公室 + 屏幕检测
       input: {
         main: resolve(root, 'index.html'),
         office: resolve(root, 'office.html'),
+        screen: resolve(root, 'screen-test.html'),
       },
     },
   },

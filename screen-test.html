@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MacBook 屏幕检测</title>
+    <link rel="stylesheet" href="./src/screen-test.css" />
+  </head>
+  <body>
+    <main id="home">
+      <h1>MacBook 屏幕检测</h1>
+      <p class="sub">坏点 · 漏光 · 色彩断层 · 均匀度 · 拖影 · 刷新率</p>
+
+      <section class="info">
+        <h2>屏幕信息</h2>
+        <dl id="info"></dl>
+      </section>
+
+      <section>
+        <h2>检测项目</h2>
+        <div id="tests"></div>
+        <button id="start" class="primary">全屏开始检测</button>
+      </section>
+
+      <section class="help">
+        <h2>怎么用</h2>
+        <ul>
+          <li>检测前把屏幕擦干净，亮度调到最高，关闭「原彩显示」和「自动调节亮度」。</li>
+          <li><kbd>→</kbd> / <kbd>空格</kbd> / 点击：下一项 · <kbd>←</kbd>：上一项 · <kbd>H</kbd>：隐藏提示 · <kbd>Esc</kbd>：退出</li>
+          <li><b>坏点</b>：在纯色画面里找颜色不对的小点。黑底上的亮点是「亮点」，白底上的黑点是「暗点」。</li>
+          <li><b>漏光</b>：关灯，看全黑画面的四边和角落有没有发白、发黄的光斑。MiniLED 屏（14/16 寸 Pro）在黑底白字周围有一圈光晕是正常的。</li>
+          <li><b>断层</b>：渐变应该平滑过渡，不该出现明显的色带。</li>
+          <li><b>刷新率</b>：ProMotion 屏应接近 120Hz；省电模式或接电源设置可能把它限制到 60Hz。</li>
+        </ul>
+        <p><a href="./index.html">← 返回开源模型小镇</a></p>
+      </section>
+    </main>
+
+    <div id="stage" hidden>
+      <canvas id="canvas"></canvas>
+      <div id="hud"><span id="hud-name"></span><span id="hud-tip"></span><span id="hud-step"></span></div>
+    </div>
+
+    <script type="module" src="./src/screen-test.js"></script>
+  </body>
+</html>
